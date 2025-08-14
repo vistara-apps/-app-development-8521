@@ -15,41 +15,34 @@ export default {
         'text-muted': 'hsl(0, 0%, 75%)',
       },
       borderRadius: {
-        sm: '6px',
-        md: '10px',
-        lg: '16px',
-        full: '9999px',
+        'sm': '6px',
+        'md': '10px',
+        'lg': '16px',
+        'full': '9999px',
       },
       spacing: {
-        xs: '4px',
-        sm: '8px',
-        md: '12px',
-        lg: '16px',
-        xl: '20px',
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
       },
       boxShadow: {
-        card: '0 4px 12px hsla(0, 0%, 0%, 0.15)',
-        focus: '0 0 0 3px hsl(45, 90%, 55%)',
+        'card': '0 4px 12px hsla(0, 0%, 0%, 0.15)',
+        'focus': '0 0 0 3px hsl(45, 90%, 55%)',
       },
       animation: {
-        'tile-fall': 'tilefall 2s linear forwards',
-        'score-pop': 'scorepop 0.3s ease-out',
-        'pulse-glow': 'pulseglow 1s ease-in-out infinite',
+        'tile-fall': 'tileFall 2s linear',
+        'pulse-glow': 'pulseGlow 0.15s ease-out',
       },
       keyframes: {
-        tilefall: {
-          '0%': { transform: 'translateY(-100px)', opacity: '0' },
-          '10%': { opacity: '1' },
-          '100%': { transform: 'translateY(calc(100vh + 100px))' },
+        tileFall: {
+          '0%': { transform: 'translateY(-100vh)' },
+          '100%': { transform: 'translateY(100vh)' }
         },
-        scorepop: {
-          '0%': { transform: 'scale(1)', opacity: '1' },
-          '50%': { transform: 'scale(1.3)', opacity: '0.8' },
-          '100%': { transform: 'scale(1)', opacity: '1' },
-        },
-        pulseglow: {
-          '0%, 100%': { boxShadow: '0 0 20px hsl(45, 90%, 55%, 0.5)' },
-          '50%': { boxShadow: '0 0 40px hsl(45, 90%, 55%, 0.8)' },
+        pulseGlow: {
+          '0%': { boxShadow: '0 0 0 0 hsl(45, 90%, 55%)' },
+          '100%': { boxShadow: '0 0 0 20px transparent' }
         }
       }
     },
